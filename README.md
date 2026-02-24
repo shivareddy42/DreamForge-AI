@@ -1,3 +1,15 @@
+---
+title: DreamForge AI Image Generator
+emoji: 🎨
+colorFrom: purple
+colorTo: blue
+sdk: gradio
+sdk_version: "4.44.1"
+app_file: app.py
+pinned: false
+license: mit
+---
+
 # DreamForge - AI Text-to-Image Generator
 
 A web-based text-to-image generator built with Stable Diffusion, PyTorch, and Gradio. Type a text prompt and generate images in real-time.
@@ -27,8 +39,8 @@ The pipeline uses three key components:
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/dreamforge.git
-cd dreamforge
+git clone https://github.com/shivareddy42/DreamForge-AI.git
+cd DreamForge-AI
 
 # Create virtual environment
 python -m venv venv
