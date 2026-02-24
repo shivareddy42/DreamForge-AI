@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+venv/
+env/
+.env
+
+*.egg-info/
+dist/
+build/
+
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Model cache (large files)
+models/
+*.bin
+*.safetensors
+*.ckpt
+
+# HuggingFace cache
+.cache/
