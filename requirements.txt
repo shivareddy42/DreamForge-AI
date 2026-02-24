@@ -3,5 +3,5 @@ diffusers>=0.25.0
 transformers>=4.35.0
 accelerate>=0.25.0
 safetensors>=0.4.0
-gradio>=4.0.0
+gradio==4.44.1
 Pillow>=10.0.0
